@@ -1,0 +1,48 @@
+<!-- BANNER / HERO -->
+    <section class="-mt-16 h-96 md:h-168 bg-cover bg-top" style="background-image:url('/img/bg-slider-1.webp')">
+        <div class="w-full h-full relative">
+            <div class="z-20 w-full h-full absolute top-0 left-0 flex items-center justify-center text-white bg-black/30">
+                <div class="p-4 text-center">
+                    <h2 class="font-fjalla-one text-2xl md:text-5xl tracking-wide uppercase text-shadow-amber dark:text-shadow-teal mb-4 text-shadow-amber">Vessel</h2>
+                    <p class="font-nova-mono text-sm md:text-2xl">The Mythical Creatures.</p>
+                    <p class="font-nova-mono text-sm md:text-2xl">Menjelaskan makhluk mitos dalam dunia fantasy, klik thumbnail untuk mengetahui informasi tiap makhluk</p>
+                    <p class="font-nova-mono text-sm md:text-2xl">Next update page vessel detail with animation skeleton bone on creature</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container w-full mx-auto h-full my-12 px-8">
+        <div class="konten-filters isotope-layout w-full p-4" data-default-filter="*" data-layout="fitRows" data-sort="original-order">
+            <ul class="isotope-filters flex gap-3 md:gap-4 md:text-3xl justify-center" data-aos="fade-up" data-aos-delay="100">
+                <li data-filter="*" class="dark:text-teal-400 text-amber-400 cursor-pointer transition-colors duration-150">All</li>
+                <li data-filter=".filter-dragon" class="dark:text-white text-slate-500 cursor-pointer transition-colors duration-150">Dragons</li>
+                <li data-filter=".filter-monster" class="dark:text-white text-slate-500 cursor-pointer transition-colors duration-150">Monsters</li>
+                <li data-filter=".filter-god" class="dark:text-white text-slate-500 cursor-pointer transition-colors duration-150">Gods</li>
+            </ul><!-- End Portfolio Filters -->
+        </div>
+        <div class="isotope-container w-full">
+            <% vessels.forEach(vessel => { %>
+            <div class="isotope-item filter-<%= vessel.filter %> relative w-full md:w-[calc(25%-8px)] mx-[4px] mb-[8px] h-128 overflow-hidden group card-vessel rounded-lg shadow-lg">
+                <div class="relative w-full h-full">
+                    <% vessel.layers.forEach(layer => { %>
+                        <%- renderVessel(layer) %>
+                    <% }) %>
+                </div>
+                <div class="absolute w-full bottom-1 bg-cover bg-center" style="background-image: url(/img/line-frame.webp);">
+                    <a href="#" class="w-full inline-block py-5 font-modern-antiqua uppercase tracking-wider text-2xl text-white text-center"><%= vessel.name %></a>
+                </div>
+            </div>
+            <% }) %>
+        </div>
+        <div class="max-w-6xl mx-auto mt-10">
+            <ul class="flex w-full justify-center gap-4 text-2xl">
+                <li class="text-slate-300 dark:text-slate-600 transition-colors duration-200"><a href="#">◁</a></li>
+                <li class="text-amber-400 dark:text-teal-400 transition-colors duration-200 hover:text-amber-400 dark:hover:text-teal-400"><a href="#">1</a></li>
+                <li class="text-slate-500 dark:text-slate-400 transition-colors duration-200 hover:text-amber-400 dark:hover:text-teal-400"><a href="#">2</a></li>
+                <li class="text-slate-500 dark:text-slate-400 transition-colors duration-200 hover:text-amber-400 dark:hover:text-teal-400"><a href="#">3</a></li>
+                <li class="text-slate-500 dark:text-slate-400 transition-colors duration-200 hover:text-amber-400 dark:hover:text-teal-400"><a href="#">▷</a></li>
+            </ul>
+        </div>
+    </div>
+    <!-- <div class="hidden transition-all duration-500 scale-110 ease-in group-hover:scale-100 group-hover:animate-fire group-hover:-translate-y-3 group-hover:scale-[1.15]"></div> -->

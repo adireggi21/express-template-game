@@ -1,0 +1,41 @@
+<div id="container" data-aos="fade-up" class="container mx-auto p-8">
+    <div class="md:w-[60rem] mx-auto border-2 border-amber-400 dark:border-teal-400 relative">
+        <h1 class="font-nova-mono text-amber-400 dark:text-teal-400 md:text-4xl font-bold tracking-wide text-center uppercase mt-4">&bull; Register Now &bull;</h1>
+        <div class="border-b-2 border-b-amber-400 dark:border-b-teal-400 w-24 my-2 mx-auto"></div>
+        <% if (errors && errors.length > 0) { %>
+            <div class="w-full p-4 bg-red-400 text-rose-700">
+                <ul>
+                    <% errors.forEach(error => { %>
+                        <li><%= error %></li>
+                    <% }) %>
+                </ul>
+            </div>
+        <% } %>
+        <form action="/register" method="post" id="contact_form" class="p-9 my-12 mx-0">
+            <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+                <div class="float-start w-[45%]">
+                    <label for="first_input"></label>
+                    <input type="text" class="bg-transparent border-b-2 border-b-slate-400  dark:border-b-teal-400 text-slate-400 dark:text-white font-mono tracking-wide mb-7 pb-3 w-full box-border transition-all duration-300 focus:outline-none focus:pb-[0.875em]" placeholder="First Name" name="fname" id="first_input" required>
+                </div>
+                <div class="float-end w-[45%]">
+                    <label for="last_input"></label>
+                    <input type="text" class="bg-transparent border-b-2 border-b-slate-400 dark:border-b-teal-400 text-slate-400 dark:text-white font-mono tracking-wide mb-7 pb-3 w-full box-border transition-all duration-300 focus:outline-none focus:pb-[0.875em]" placeholder="Last Name" name="lname" id="last_input" required>
+                </div>
+                <div class="w-full">
+                    <label for="emailinput"></label>
+                    <input type="email" class="bg-transparent border-b-2 border-b-slate-400 dark:border-b-teal-400 text-slate-400 dark:text-white font-mono tracking-wide mb-7 pb-3 w-full box-border transition-all duration-300 focus:outline-none focus:pb-[0.875em]" placeholder="Email" name="email" id="email_input" required>
+                </div>
+                <div class="w-full">
+                    <label for="password_input"></label>
+                    <input type="password" class="bg-transparent border-b-2 border-b-slate-400 dark:border-b-teal-400 text-slate-400 dark:text-white font-mono tracking-wide mb-7 pb-3 w-full box-border transition-all duration-300 focus:outline-none focus:pb-[0.875em]" placeholder="Password" name="password" id="password_input" required>
+                </div>
+                <div class="w-full">
+                    <label for="confirm_input"></label>
+                    <input type="password" class="bg-transparent border-b-2 border-b-slate-400 dark:border-b-teal-400 text-slate-400 dark:text-white font-mono tracking-wide mb-7 pb-3 w-full box-border transition-all duration-300 focus:outline-none focus:pb-[0.875em]" placeholder="Confirm Password" name="password_confirm" id="confirm_input" required>
+                </div>
+                <div class="submit text-center">
+                    <button class="bg-transparent border-slate-400 dark:border-teal-400 text-slate-400 dark:text-teal-400 border-2 inline-block font-mono text-sm font-bold outline-none py-4 w-40 transition-all duration-300 uppercase hover:bg-slate-500 dark:hover:bg-teal-100 hover:text-white">Register</button>
+                </div>
+        </form><!-- // End form -->
+    </div>
+</div><!-- // End #container -->

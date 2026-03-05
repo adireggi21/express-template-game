@@ -1,0 +1,61 @@
+<!-- BANNER / HERO -->
+    <section class="-mt-16 h-96 md:h-168 bg-cover bg-center" style="background-image:url('./img/bg-slider-3.webp')">
+        <div class="w-full h-full relative">
+            <div class="z-20 w-full h-full absolute top-0 left-0 flex items-center justify-center text-white bg-black/30">
+                <div class="p-4 text-center">
+                    <h2 class="font-fjalla-one text-2xl md:text-5xl tracking-wide uppercase text-shadow-amber dark:text-shadow-teal mb-4 text-shadow-amber">News</h2>
+                    <p class="font-nova-mono text-sm md:text-2xl line-clamp-4 md:line-clamp-20">Menampilkan halaman info & update, klik thumbnail untuk melihat isi konten</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- <hr class="my-10 border-t-4">
+    <div class="container mx-auto">
+        <div class="rounded-lg shadow-lg p-10 relative">
+            <div class="w-10 h-10 bg-sky-400/50 hover:bg-sky-500 transition rounded-full flex fixed bottom-5 right-5 cursor-pointer"><a href="#" class="m-auto text-sm text-white">↟</a></div>
+            <img src="./img/2.png" alt="Sandalpohn" width="150" class="float-left mr-3">
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Laborum cupiditate id expedita amet cumque, dolorem optio soluta ex! Molestias esse minus, similique modi quos veritatis mollitia. Molestiae commodi veniam delectus enim quam magnam. Similique in facilis praesentium dignissimos voluptatum. Officia deserunt corrupti libero rem laudantium impedit delectus animi veniam totam ea, ipsum earum deleniti provident architecto iusto ratione cum dicta, vel perferendis nisi sequi sit! Perferendis, minima ipsa ex illo ipsam nihil similique beatae iste laudantium omnis quidem ullam sequi, tenetur deserunt commodi aut atque in ratione itaque. Asperiores provident sapiente deleniti sit odit vero eius quaerat esse impedit temporibus.</p>
+        </div>
+    </div> -->
+    <!-- <hr class="mx-auto border-t-4 border-slate-400 px-8 w-1/2 dark:bg-slate-100"> -->
+    <div class="mx-auto px-6 py-2" >
+        <div class="konten-filters isotope-layout w-full p-4" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+            <ul class="isotope-filters flex gap-3 md:gap-4 md:text-3xl justify-center" data-aos="fade-up" data-aos-delay="100">
+                <li data-filter="*" class="dark:text-teal-400 text-amber-400 cursor-pointer transition-colors duration-150">All</li>
+                <li data-filter=".filter-character" class="dark:text-white text-slate-500 cursor-pointer transition-colors duration-150">Character</li>
+                <li data-filter=".filter-skill" class="dark:text-white text-slate-500 cursor-pointer transition-colors duration-150">Skill</li>
+                <li data-filter=".filter-vessel" class="dark:text-white text-slate-500 cursor-pointer transition-colors duration-150">Vessel</li>
+                <li data-filter=".filter-weapon" class="dark:text-white text-slate-500 cursor-pointer transition-colors duration-150">Weapon</li>
+                <li data-filter=".filter-lore" class="dark:text-white text-slate-500 cursor-pointer transition-colors duration-150">Lore</li>
+                <li data-filter=".filter-maps" class="dark:text-white text-slate-500 cursor-pointer transition-colors duration-150">Map</li>
+            </ul><!-- End Portfolio Filters -->
+        </div>
+        <div class="my-8">
+            <div class="isotope-container grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-4 mx-auto container">
+                <% news.forEach(newx => { %>
+                    <div class="isotope-item filter-<%= newx.type.toLowerCase() %> h-80 relative rounded-md shadow-lg bg-white/70 dark:bg-slate-700 overflow-hidden my-1 w-full sm:w-1/2 md:w-[calc(20%-8px)] transition-colors duration-200 hover:bg-slate-300 dark:hover:bg-slate-900" data-aos="fade-up">
+                        <a href="/news/detail">
+                            <div class="h-48 overflow-hidden">
+                                <img src="/img/<%= newx.image %>" alt="" class="w-full h-full object-cover object-top" loading="lazy">
+                            </div>
+                            <div class="py-2 px-3">
+                                <div class="flex mb-1"><span class="text-sm text-slate-400"><%= formatTanggal(newx.date) %></span> <% if (badgeNew(newx.date)) { %><span class="text-sm inline-block ml-2 px-2 bg-rose-500 text-white">NEW</span><% } %></div>
+                                <p class="font-nova-mono text-slate-800 dark:text-slate-200"><%= newx.desc %></p>
+                            </div>
+                            <div class="absolute top-0 right-0 z-10 text-white font-fjalla-one px-4 py-0.5 bg-amber-500 dark:bg-teal-500 w-24 text-center"><%= newx.type %></div>
+                        </a>
+                    </div>
+                <% }) %>
+            </div>
+        </div>
+
+        <div class="max-w-6xl mx-auto mt-10">
+            <ul class="flex w-full justify-center gap-4 text-2xl">
+                <li class="text-slate-300 dark:text-slate-600 transition-colors duration-200"><a href="#">◁</a></li>
+                <li class="text-amber-400 dark:text-teal-400 transition-colors duration-200 hover:text-amber-400"><a href="#">1</a></li>
+                <li class="text-slate-500 dark:text-slate-400 transition-colors duration-200 hover:text-amber-400"><a href="#">2</a></li>
+                <li class="text-slate-500 dark:text-slate-400 transition-colors duration-200 hover:text-amber-400"><a href="#">3</a></li>
+                <li class="text-slate-500 dark:text-slate-400 transition-colors duration-200 hover:text-amber-400"><a href="#">▷</a></li>
+            </ul>
+        </div>
+    </div>

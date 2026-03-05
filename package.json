@@ -1,0 +1,33 @@
+{
+  "name": "express-glory",
+  "version": "1.0.0",
+  "description": "testing express dan tailwind 3",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "npx tailwindcss -i ./src/input.css -o ./web/css/style.css",
+    "dev": "nodemon app.js"
+  },
+  "author": "cacing planet",
+  "license": "ISC",
+  "devDependencies": {
+    "nodemon": "^3.1.14",
+    "tailwindcss": "^3.4.19"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "connect-flash": "^0.1.1",
+    "connect-mongo": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "csurf": "^1.11.0",
+    "dotenv": "^17.3.1",
+    "ejs": "^4.0.1",
+    "express": "^5.2.1",
+    "express-ejs-layouts": "^2.5.1",
+    "express-rate-limit": "^8.2.1",
+    "express-session": "^1.19.0",
+    "express-validator": "^7.3.1",
+    "mongoose": "^9.2.2"
+  },
+  "type": "module"
+}

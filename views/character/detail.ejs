@@ -1,0 +1,99 @@
+<!-- BANNER / HERO -->
+    <section class="relative -mt-16 w-full h-screen bg-cover bg-left-bottom character-section overflow-hidden" style="background-image:url('/img/character/<%= character.images.background %>.webp')">
+        <!-- <div class="main-parallax"></div> -->
+        <div class="bg-cloud-back-left absolute inset-0 z-5">
+            <img src="/img/character/icon/bg-char-1l.webp" loading="lazy" alt="Cloud BG Left" class="w-full h-full object-cover">
+        </div>
+        <div class="bg-cloud-back-right absolute inset-0 z-5">
+            <img src="/img/character/icon/bg-char-1r.webp" loading="lazy" alt="Cloud BG Right" class="w-full h-full object-cover">
+        </div>
+        <div class="bg-forest-back absolute inset-0 z-10">
+            <img src="/img/character/icon/bg-char-2.webp" loading="lazy" alt="Forest" class="w-full h-full object-cover">
+        </div>
+        <div class="bg-ground-mid absolute inset-0 z-15">
+            <img src="/img/character/icon/bg-char-3.webp" loading="lazy" alt="Ground" class="w-full h-full object-cover">
+        </div>
+        <div class="bg-tree-mid-left absolute inset-0 z-20">
+            <img src="/img/character/icon/bg-char-4l.webp" loading="lazy" alt="Tree Left" class="w-full h-full object-cover">
+        </div>
+        <div class="bg-tree-mid-right absolute inset-0 z-20">
+            <img src="/img/character/icon/bg-char-4r.webp" loading="lazy" alt="Tree Right" class="w-full h-full object-cover">
+        </div>
+        <div class="char-stats absolute inset-0 flex items-center mx-auto justify-center z-25 max-w-[50rem]">
+            <canvas id="statChart"></canvas>
+        </div>
+        <div class="char-picture absolute inset-0 flex items-end justify-center z-30 cursor-pointer">
+            <img src="/img/character/char/<%= character.images.character[0] %>.webp" alt="Picture Character" loading="lazy" class="w-auto h-[90vh] object-contain animate-breathing">
+        </div>
+        <div class="bg-cliff-front-left absolute inset-0 z-35">
+            <img src="/img/character/icon/bg-char-5l.webp" loading="lazy" alt="CLiff Left" class="w-full h-full object-cover">
+        </div>
+        <div class="bg-cliff-front-right absolute inset-0 z-35">
+            <img src="/img/character/icon/bg-char-5r.webp" loading="lazy" alt="CLiff Right" class="w-full h-full object-cover">
+        </div>
+    </section>
+    <section class="container w-full mx-auto h-screen absolute top-0 z-40">
+        <div class="w-full h-full p-8 absolute top-64 md:top-56 md:left-44">
+            <div class="char-grade">
+                <p class="text-3xl md:text-5xl text-white font-fjalla-one uppercase"><%= character.name %></p>
+                <div class="border-b-2 border-b-amber-400 dark:border-b-teal-400 w-24 my-2"></div>
+                <img src="/img/character/icon/<%= character.grade %>.webp" alt="Grade" class="w-14 md:w-16" id="char-grade">
+                <p class="text-sm font-nova-mono text-white mb-8">Lorem ipsum dolor sit amet consectetur.</p>
+                <table class="border-collapse border-0 w-full character-table">
+                    <tbody>
+                        <tr>
+                            <td class="py-1 md:py-2 w-[25%] md:w-[10%] text-center text-slate-700 font-semibold">Age</td>
+                            <td class="py-1 md:py-2 w-[75%] md:w-[90%] text-white px-5"><%= character.about.age %></td>
+                        </tr>
+                        <tr>
+                            <td class="py-1 md:py-2 w-[25%] md:w-[10%] text-center text-slate-700 font-semibold">From</td>
+                            <td class="py-1 md:py-2 w-[75%] md:w-[90%] text-white px-5"><%= character.about.from %></td>
+                        </tr>
+                        <tr>
+                            <td class="py-1 md:py-2 w-[25%] md:w-[10%] text-center text-slate-700 font-semibold">Vessel</td>
+                            <td class="py-1 md:py-2 w-[75%] md:w-[90%] text-white px-5"><%= character.about.vessel %></td>
+                        </tr>
+                        <tr>
+                            <td class="py-1 md:py-2 w-[25%] md:w-[10%] text-center text-slate-700 font-semibold">Likes</td>
+                            <td class="py-1 md:py-2 w-[75%] md:w-[90%] text-white px-5"><%= character.about.likes %></td>
+                        </tr>
+                        <tr>
+                            <td class="py-1 md:py-2 w-[25%] md:w-[10%] text-center text-slate-700 font-semibold">Hobbies</td>
+                            <td class="py-1 md:py-2 w-[75%] md:w-[90%] text-white px-5"><%= character.about.hobbies %></td>
+                        </tr>
+                        <tr>
+                            <td class="py-1 md:py-2 w-[25%] md:w-[10%] text-center text-slate-700 font-semibold">Skill</td>
+                            <td class="py-1 md:py-2 w-[75%] md:w-[90%] text-white px-5"><%= character.about.skill %></td>
+                        </tr>
+                        <tr>
+                            <td class="py-1 md:py-2 w-[25%] md:w-[10%] text-center text-slate-700 font-semibold">Weapon</td>
+                            <td class="py-1 md:py-2 w-[75%] md:w-[90%] text-white px-5"><%= character.about.weapon %></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="my-6 text-justify md:bottom-[48rem]">
+                <div class="char-desc md:w-2/5 md:absolute md:right-0 md:bottom-168 char-description">
+                    <p class="text-3xl md:text-5xl text-white font-fjalla-one uppercase">Description</p>
+                    <div class="border-b-2 border-b-amber-400 dark:border-b-teal-400 w-24 my-2"></div>
+                    <p class="text-sm md:text-xl font-nova-mono text-white">Lorem ipsum, dolor sit amet consectetur adipisicing elit. At nihil unde pariatur perferendis vero neque sunt quis fugiat officia, quod suscipit fuga sapiente, voluptatibus dignissimos! Eligendi earum recusandae ab deleniti consectetur assumenda dolor? Cupiditate nam soluta vel voluptas modi, obcaecati odio eligendi vero. In nihil similique quisquam aut ullam est?</p>
+                </div>
+            </div>
+        </div>
+        <div class="container w-full h-full p-8 absolute top-20 md:left-44 move-character">
+            <a href="/characters" class="inline-block border-2 border-amber-400 dark:border-teal-400 text-amber-400 dark:text-teal-400 transition-colors hover:bg-amber-800 dark:hover:bg-teal-800 font-nova-mono px-4 py-1">Return</a>
+        </div>
+    </section>
+
+    <div class="md:w-4/6 w-4/5 h-full mx-auto p-4 mt-80 md:mt-20 shadow-lg rounded-md" data-aos="fade-up">
+        <div class="w-full h-full rounded-md bg-white/30 dark:bg-slate-700/30 p-6 md:p-12">
+            <p class="mt-2">
+                <span class="text-justify text-slate-500 dark:text-white font-nova-mono before:content-['🔹'] before:text-sm before:mr-3 inline-block text-xl md:text-2xl mb-1">Story Character</span>
+                <hr class="my-4 border-t-0 border-l-0 border-r-0 border-b-[1px] border-b-amber-500 dark:border-b-teal-400">
+                <img src="/img/bg-2.webp" loading="lazy" alt="Cover" class="object-cover w-full">
+                <span class="text-sm md:text-xl text-justify inline-block text-slate-500 dark:text-white font-nova-mono">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Asperiores architecto vel, porro ea, laudantium quibusdam adipisci qui est tempore veritatis ipsam quo reprehenderit! Veritatis, excepturi! Earum non amet rem vel praesentium recusandae numquam maxime voluptas ex, deserunt nihil vitae repellat, repudiandae architecto suscipit obcaecati mollitia explicabo nesciunt voluptatem molestias distinctio nam. Odio iste, amet quisquam repudiandae fuga fugit, cum nostrum iusto officiis voluptatibus iure. Optio repellat qui commodi ut adipisci hic itaque exercitationem consequuntur obcaecati ipsam beatae, doloribus architecto, laboriosam voluptatibus neque accusantium eius fugit ipsum illum quibusdam animi error quas praesentium assumenda! Totam, iusto perspiciatis. Iure dicta aut vero, facere cumque maxime natus est id nihil! Iure mollitia voluptatibus incidunt. Accusantium fugit est ut ipsa sint nesciunt, incidunt, dicta impedit vero ratione, numquam dolor voluptatibus repudiandae alias hic laborum veniam quaerat natus praesentium quam unde blanditiis doloremque aliquam. Explicabo in officia, sunt asperiores obcaecati nihil quas, voluptatem magni, error unde cumque? Accusantium tenetur minus suscipit, placeat at modi illum eaque dolores aliquam. Corrupti voluptates alias dolorum nam similique et voluptatum nulla ex reiciendis velit officiis fuga mollitia voluptate est recusandae expedita provident, ratione quibusdam ducimus? Consequuntur facere illum exercitationem eaque? Quisquam unde exercitationem maxime esse inventore ab, similique corporis?</span>
+            </p>
+        </div>
+    </div>
+
+    <script>const charStatic = <%- JSON.stringify(character.static) %>; </script>

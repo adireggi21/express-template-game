@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:title" content="<%= title %>">
+    <meta property="og:description" content="Portfolio Web & Game Developer">
+    <meta property="og:type" content="website">
+    <title><%= title %></title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fjalla+One&family=Nova+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/custome.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <% if ((typeof styles != 'undefined') && (styles)) { %>
+        <% styles.forEach(style => { %>
+            <link rel="stylesheet" href="<%= style %>">
+        <% }) %>
+    <% } %>
+</head>
+<body class="bg-slate-200 dark:bg-slate-800 relative transition duration-300">
+    <div id="splash-loading" class="bg-slate-800 w-full h-screen z-50 fixed top-0 flex items-center justify-center text-white transition-all duration-500">
+        <div class="p-4 text-center">
+            <div class="w-[50px] h-[85px] animate-walk ml-6" style="background-image: url('/img/mc_sprite.webp'); background-position-y: -85px"></div>
+            <div class="loading md:text-3xl uppercase font-fjalla-one">
+                <span>L</span><span>o</span><span>a</span><span>d</span><span>i</span><span>n</span><span>g</span><span>.</span><span>.</span><span>.</span>
+            </div>
+        </div>
+    </div>
+    <section class="fixed inset-0 -z-10">
+        <canvas id="bg-fireflies" class="absolute inset-0 z-0 invisible dark:visible"></canvas>
+    </section>
+    <!-- NAVBAR -->
+    <header class="sticky top-0 z-45 backdrop-blur-md">
+        <div class="container mx-auto hidden md:block">
+            <div class="flex h-16 items-center">
+                <div class="text-white text-xl font-fjalla-one md:px-4"><a href="/" class="tracking-wide transition-colors duration-300 hover:text-amber-400 dark:hover:text-teal-400">The Unknown Soldier</a></div>
+                <nav class="absolute left-1/2 -translate-x-1/2">
+                    <ul class="flex gap-6 text-white">
+                        <% mainMenus.forEach(menu => { %>
+                            <li><a href="<%= menu.routes %>" class="font-nova-mono text-lg <%= menu.active ? 'text-amber-400 dark:text-teal-400' :  'hover:text-amber-400 dark:hover:text-teal-400' %> transition-colors duration-300"><%= menu.name %></a></li>
+                        <% }) %>
+                    </ul>
+                </nav>
+                <div class="ml-auto flex items-center gap-6 text-white md:px-4">
+                    <!-- USER -->
+                    <div class="relative group">
+                        <a href="#" class="font-nova-mono text-lg hover:text-amber-400 dark:hover:text-teal-400">
+                            <%- isLoginEmail ? isLoginName : '<i class="fa-regular fa-user mr-1 text-sm"></i> Login' %>
+                        </a>
+                        <ul class="absolute right-0 mt-2 w-40 bg-white/20 backdrop-blur-md rounded shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300">
+                            <% if (isLoginEmail) { %>
+                                <li><a href="/profile" class="block px-4 py-2 hover:text-amber-400 dark:hover:text-teal-400">Profile</a></li>
+                                <li><a href="/logout" class="block px-4 py-2 hover:text-amber-400 dark:hover:text-teal-400">Logout</a></li>
+                            <% } else { %>
+                                <% authMenus.forEach(menu => { %>
+                                    <li><a href="<%= menu.routes %>" class="block px-4 py-2 <%= menu.active ? 'text-amber-400 dark:text-teal-400' :  'hover:text-amber-400 dark:hover:text-teal-400' %>"><%= menu.name %></a></li>
+                                <% }) %>
+                            <% } %>
+                        </ul>
+                    </div>
+                    <!-- TOGGLE -->
+                    <label for="toggle-theme" class="relative inline-block w-9 h-5 cursor-pointer">
+                        <input type="checkbox" id="toggle-theme" class="peer hidden">
+                        <div class="absolute inset-0 bg-slate-500 rounded-full peer-checked:bg-teal-400"></div>
+                        <div class="absolute left-0.5 top-[0.1rem] w-4 h-4 bg-white rounded-full
+                                    transition-all peer-checked:left-[1.15rem]"></div>
+                    </label>
+                </div>
+            </div>
+        </div>
+        <div class="container mx-auto block md:hidden">
+            <div class="flex h-16 justify-between">
+                <div class="my-auto text-white text-xl font-fjalla-one px-1"><a href="index.html" class="tracking-wide transition-colors duration-300 hover:text-amber-400 dark:hover:text-teal-400 px-1">The Glory Of Reza</a></div>
+                <nav class="px-2">
+                    <a href="#" id="mobile-menu-bar" class="w-full text-end inline-block py-4 font-nova-mono text-lg hover:text-amber-400 dark:hover:text-teal-400 transition-colors duration-300 text-white"><i class="fa-solid fa-bars"></i></a>
+                </nav>
+            </div>
+            <div class="backdrop-blur-md bg-black/60 absolute w-full h-screen top-0 invisible transition-all duration-150 ease-out mobile-menu">
+                <ul class="text-white text-center">
+                    <% menus.forEach(menu => { %>
+                        <li class="py-4 hover:bg-black/70 transition-colors duration-200"><a href="<%= menu.routes %>" class="font-nova-mono text-lg hover:text-amber-400 dark:hover:text-teal-400 transition-colors duration-300"><%= menu.name %></a></li>
+                    <% }) %>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <%- body  %>
+
+    <div class="mb-24"></div>
+
+    <div class="mx-auto w-full bg-slate-700 dark:bg-gradient-to-br dark:from-slate-500 dark:to-slate-900 z-40 <% if (typeof footer != 'undefined') { %><%= footer %><% } %>">
+        <footer class="py-9 text-sm">
+            <p class="text-center text-white">© Copyright <b>Cacing Planet</b> All Rights Reserved</p>
+            <div class="w-full flex justify-center mt-4 gap-3">
+                <a href="#" target="_blank" class="w-9 h-9 flex items-center justify-center border-2 border-white rounded-full text-white hover:bg-white hover:text-slate-700 transition"><i class="fa-brands fa-twitter"></i></a>
+                <a href="https://www.youtube.com/@cacingplanetshort" target="_blank" class="w-9 h-9 flex items-center justify-center border-2 border-white rounded-full text-white hover:bg-white hover:text-slate-700 transition"><i class="fa-brands fa-youtube"></i></a>
+                <a href="https://github.com/adi21w" target="_blank" class="w-9 h-9 flex items-center justify-center border-2 border-white rounded-full text-white hover:bg-white hover:text-slate-700 transition"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.facebook.com/adi.widarjo21" target="_blank" class="w-9 h-9 flex items-center justify-center border-2 border-white rounded-full text-white hover:bg-white hover:text-slate-700 transition"><i class="fa-brands fa-facebook"></i></a>
+                <a href="https://www.instagram.com/adiwidarjo/" target="_blank" class="w-9 h-9 flex items-center justify-center border-2 border-white rounded-full text-white hover:bg-white hover:text-slate-700 transition"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/adi-widarjo-b2755a322/" target="_blank" class="w-9 h-9 flex items-center justify-center border-2 border-white rounded-full text-white hover:bg-white hover:text-slate-700 transition"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+            <p class="text-center text-white my-4">
+                Designed by <a href="https://backdev.pasxengine.com/" class="text-slate-400">Cacing Planet</a>
+            </p>
+        </footer>
+    </div>
+
+    <% if ((typeof scripts != 'undefined') && (scripts)) { %>
+        <% scripts.forEach(script => { %>
+            <script src="<%= script %>"></script>
+        <% }) %>
+    <% } %>
+    <script src="/js/jquery-4.0.0.slim.min.js"></script>
+    <script src="/js/firefiles.js"></script>
+    <script src="/js/apps.js"></script>
+    <script src="/js/script.js"></script>
+</body>
+</html>

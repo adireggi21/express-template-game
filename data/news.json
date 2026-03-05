@@ -1,0 +1,38 @@
+[
+    {
+        "image": "lore/lore-cover-20.webp",
+        "date": "2026-02-22",
+        "desc": "Lore Chapter 20 Release",
+        "type": "Lore"
+    },
+    {
+        "image": "lore/lore-cover-13.webp",
+        "date": "2026-02-01",
+        "desc": "Lore Chapter 13 Release",
+        "type": "Lore"
+    },
+    {
+        "image": "DIFFA.webp",
+        "date": "2026-02-15",
+        "desc": "New Character Release",
+        "type": "Character"
+    },
+    {
+        "image": "fire-orb.webp",
+        "date": "2026-01-26",
+        "desc": "Penambahan skill extend fusion, dimana user dapat membuat air panas untuk seduh kopi",
+        "type": "Skill"
+    },
+    {
+        "image": "bgx.webp",
+        "date": "2026-01-17",
+        "desc": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero, dolore.",
+        "type": "Maps"
+    },
+    {
+        "image": "FINA.webp",
+        "date": "2026-01-14",
+        "desc": "New Character Release",
+        "type": "Character"
+    }
+]

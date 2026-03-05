@@ -1,0 +1,66 @@
+[
+    {
+        "images" : {"background" : "bg-char-1", "character" : ["Levi-1", "Levi-2", "Levi-3"]},
+        "name" : "Levi Ainsworth",
+        "form": ["base", "knight", "dark riders"],
+        "grade" : "class-sss",
+        "about" : {
+            "age" : 25,
+            "from" : "Horizon",
+            "vessel" : "N/A",
+            "likes" : "Coffee",
+            "hobbies" : "Fishing, Hunting for rare items",
+            "skill" : "Lux Ordinary",
+            "weapon" : "Ascalon"
+        },
+        "static" : {
+            "border" : "#ffcc86",
+            "background" : "rgba(255,204,134,0.2)",
+            "point" : [88, 42, 90, 72, 25]
+        },
+        "shadow" : "yellow"
+    },
+    {
+        "images" : {"background" : "bg-char-2", "character" : ["Anith-1"]},
+        "name" : "Anith Devienne",
+        "form": ["base"],
+        "grade" : "class-c",
+        "about" : {
+            "age" : 24,
+            "from" : "Horizon",
+            "vessel" : "N/A",
+            "likes" : "Cooking",
+            "hobbies" : "Learn New Thing",
+            "skill" : "N/A",
+            "weapon" : "N/A"
+        },
+        "static" : {
+            "border" : "#ffcc86",
+            "background" : "rgba(255,204,134,0.2)",
+            "point" : [0, 0, 0, 0, 0]
+        },
+        "shadow" : "blue"
+    },
+    {
+        "images" : {"background" : "bg-char-3", "character" : ["Rezelith-1", "Rezelith-2"]},
+        "name" : "Rezelith Aurelia",
+        "form": ["base"],
+        "grade" : "class-c",
+        "about" : {
+            "age" : 25,
+            "from" : "Horizon",
+            "vessel" : "N/A",
+            "likes" : "Experiment",
+            "hobbies" : "Learn Medic",
+            "skill" : "N/A",
+            "weapon" : "N/A"
+        },
+        "static" : {
+            "border" : "#ffcc86",
+            "background" : "rgba(255,204,134,0.2)",
+            "point" : [0, 0, 0, 0, 0]
+        },
+        "shadow" : "brown",
+        "slug": "rezelith-aurelia"
+    }
+]

@@ -1,0 +1,11 @@
+[
+    {"name" : "Home", "routes": "/", "order": 0},
+    {"name" : "Characters", "routes": "/characters", "order": 0},
+    {"name" : "Skills", "routes": "/skill", "order": 0},
+    {"name" : "Vessels", "routes": "/vessel", "order": 0},
+    {"name" : "Weapons", "routes": "/weapon", "order": 0},
+    {"name" : "Lores", "routes": "/lore", "order": 0},
+    {"name" : "Maps", "routes": "/map", "order": 0},
+    {"name" : "Login", "routes": "/login", "order": 1},
+    {"name" : "Register", "routes": "/register", "order": 1}
+]

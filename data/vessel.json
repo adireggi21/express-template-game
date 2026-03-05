@@ -1,0 +1,293 @@
+[
+    {
+        "name": "bahamut",
+        "filter": "dragon",
+        "layers": [
+            {
+                "type": "background",
+                "src": "bahamut-bg.webp",
+                "depth": 0.2
+            },
+            {
+                "type": "creature",
+                "src": "bahamut.webp",
+                "hover": "group-hover:-translate-y-3 group-hover:scale-[1.15]",
+                "depth": 0.6
+            },
+            {
+                "type": "effect",
+                "src": "bahamut-fx.webp",
+                "blend": "mix-blend-hard-light",
+                "hover": "group-hover:scale-110 group-hover:animate-fire"
+            }
+        ]
+    },
+    {
+        "name": "albion",
+        "filter": "dragon",
+        "layers": [
+            {
+                "type": "background",
+                "src": "albion-bg.webp"
+            },
+            {
+                "type": "creature",
+                "src": "albion.webp",
+                "hover": "group-hover:-translate-y-3 group-hover:scale-[1.15]"
+            },
+            {
+                "type": "extra",
+                "src": "albion-x1.webp",
+                "z": 20,
+                "hover": "group-hover:scale-90 group-hover:-bottom-7"
+            },
+            {
+                "type": "effect",
+                "src": "albion-fx.webp",
+                "blend": "mix-blend-hard-light",
+                "hover": "group-hover:scale-110 group-hover:animate-fire"
+            }
+        ]
+    },
+    {
+        "name": "salamander",
+        "filter": "dragon",
+        "layers": [
+            {
+                "type": "background",
+                "src": "salamander-bg.webp"
+            },
+            {
+                "type": "creature",
+                "src": "salamander.webp",
+                "hover": "group-hover:-translate-y-3 group-hover:scale-[1.15]"
+            },
+            {
+                "type": "extra",
+                "src": "salamander-x1.webp",
+                "z": 20,
+                "hover": "group-hover:scale-150 group-hover:bottom-32"
+            },
+            {
+                "type": "effect",
+                "src": "salamander-fx.webp",
+                "blend": "mix-blend-hard-light",
+                "hover": "group-hover:scale-110 group-hover:animate-fire"
+            }
+        ]
+    },
+    {
+        "name": "leviathan",
+        "filter": "dragon",
+        "layers": [
+            {
+                "type": "background",
+                "src": "leviathan-bg.webp"
+            },
+            {
+                "type": "creature",
+                "src": "leviathan.webp",
+                "hover": "group-hover:-translate-y-3 group-hover:scale-[1.15]"
+            },
+            {
+                "type": "extra",
+                "src": "leviathan-x1.webp",
+                "z": 20,
+                "hover": "group-hover:scale-150 group-hover:bottom-32"
+            },
+            {
+                "type": "effect",
+                "src": "leviathan-fx.webp",
+                "blend": "mix-blend-hard-light",
+                "hover": "group-hover:scale-110 group-hover:animate-fire"
+            }
+        ]
+    },
+    {
+        "name": "ghorath",
+        "filter": "dragon",
+        "layers": [
+            {
+                "type": "background",
+                "src": "ghorath-bg.webp"
+            },
+            {
+                "type": "extra",
+                "src": "ghorath-x1.webp"
+            },
+            {
+                "type": "creature",
+                "src": "ghorath.webp",
+                "hover": "group-hover:-translate-y-3 group-hover:scale-[1.15]"
+            },
+            {
+                "type": "effect",
+                "src": "ghorath-fx.webp",
+                "hover": "group-hover:scale-110 group-hover:animate-splash"
+            }
+        ]
+    },
+    {
+        "name": "vayrion",
+        "filter": "dragon",
+        "layers": [
+            {
+                "type": "background",
+                "src": "vayrion-bg.webp"
+            },
+            {
+                "type": "extra",
+                "src": "vayrion-x1.webp",
+                "hover": "group-hover:animate-fire"
+            },
+            {
+                "type": "creature",
+                "src": "vayrion.webp",
+                "hover": "group-hover:-translate-y-3 group-hover:scale-[1.15]"
+            },
+            {
+                "type": "effect",
+                "src": "vayrion-fx.webp",
+                "blend": "mix-blend-hard-light",
+                "hover": "group-hover:scale-110 group-hover:animate-fire"
+            }
+        ]
+    },
+    {
+        "name": "anubis",
+        "filter": "god",
+        "layers": [
+            {
+                "type": "background",
+                "src": "anubis-bg.webp"
+            },
+            {
+                "type": "extra",
+                "src": "anubis-x1.webp"
+            },
+            {
+                "type": "creature",
+                "src": "anubis.webp",
+                "hover": "group-hover:-translate-y-3 group-hover:scale-[1.15]"
+            },
+            {
+                "type": "effect",
+                "src": "anubis-fx.webp",
+                "blend": "mix-blend-hard-light",
+                "hover": "group-hover:scale-110 group-hover:animate-fire"
+            }
+        ]
+    },
+    {
+        "name": "minotaur",
+        "filter": "monster",
+        "layers": [
+            {
+                "type": "background",
+                "src": "minotaur-bg.webp"
+            },
+            {
+                "type": "creature",
+                "src": "minotaur.webp",
+                "hover": "group-hover:-translate-y-3 group-hover:scale-[1.15]"
+            },
+            {
+                "type": "effect",
+                "src": "minotaur-fx.webp",
+                "blend": "mix-blend-hard-light",
+                "hover": "group-hover:scale-110 group-hover:animate-fire"
+            }
+        ]
+    },
+    {
+        "name": "cyclops",
+        "filter": "monster",
+        "layers": [
+            {
+                "type": "background",
+                "src": "cyclops-bg.webp"
+            },
+            {
+                "type": "effect",
+                "src": "cyclops-fx2.webp",
+                "hover": "group-hover:scale-110 group-hover:animate-fire"
+            },
+            {
+                "type": "creature",
+                "src": "cyclops.webp",
+                "hover": "group-hover:-translate-y-3 group-hover:scale-[1.15]"
+            },
+            {
+                "type": "extra",
+                "src": "cyclops-x1.webp"
+            },
+            {
+                "type": "effect",
+                "src": "cyclops-fx.webp",
+                "blend": "mix-blend-hard-light",
+                "hover": "group-hover:scale-110 group-hover:animate-fire"
+            }
+        ]
+    },
+    {
+        "name": "succubus",
+        "filter": "monster",
+        "layers": [
+            {
+                "type": "background",
+                "src": "succubus-bg.webp"
+            },
+            {
+                "type": "effect",
+                "src": "succubus-fx2.webp",
+                "hover": "group-hover:scale-110 group-hover:animate-fire"
+            },
+            {
+                "type": "creature",
+                "src": "succubus.webp",
+                "hover": "group-hover:-translate-y-3 group-hover:scale-[1.15]"
+            },
+            {
+                "type": "extra",
+                "src": "succubus-x1.webp"
+            },
+            {
+                "type": "effect",
+                "src": "succubus-fx.webp",
+                "blend": "mix-blend-hard-light",
+                "hover": "group-hover:scale-110 group-hover:animate-fire"
+            }
+        ]
+    },
+    {
+        "name": "ra",
+        "filter": "god",
+        "layers": [
+            {
+                "type": "background",
+                "src": "ra-bg.webp"
+            },
+            {
+                "type": "extra",
+                "src": "ra-x1.webp"
+            },
+            {
+                "type": "extra",
+                "src": "ra-x2.webp",
+                "class": "scale-110",
+                "hover": "group-hover:scale-100"
+            },
+            {
+                "type": "creature",
+                "src": "ra.webp",
+                "hover": "group-hover:-translate-y-3 group-hover:scale-[1.15]"
+            },
+            {
+                "type": "effect",
+                "src": "ra-fx.webp",
+                "blend": "mix-blend-hard-light",
+                "hover": "group-hover:scale-110 group-hover:animate-fire"
+            }
+        ]
+    }
+]

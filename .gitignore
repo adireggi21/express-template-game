@@ -1,0 +1,6 @@
+# My Files
+node_modules/
+web/img/**
+!web/img/**/
+!web/img/**/.gitkeep
+.env*

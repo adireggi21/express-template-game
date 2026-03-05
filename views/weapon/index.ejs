@@ -1,0 +1,42 @@
+<!-- BANNER / HERO -->
+    <section class="-mt-16 h-96 md:h-168 bg-cover bg-center" style="background-image:url('/img/bg-slider-4.webp')">
+        <div class="w-full h-full relative">
+            <div class="z-20 w-full h-full absolute top-0 left-0 flex items-center justify-center text-white bg-black/30">
+                <div class="p-4 text-center">
+                    <h2 class="font-fjalla-one text-2xl md:text-5xl tracking-wide uppercase text-shadow-amber dark:text-shadow-teal mb-4 text-shadow-amber">Weapons</h2>
+                    <p class="font-nova-mono text-sm md:text-2xl">Halaman menampilkan seluruh senjata legendaris</p>
+                    <p class="font-nova-mono text-sm md:text-2xl">Next Update show information weapon on click content</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container mx-auto px-6 py-2 my-10" >
+        <h2 class="text-center w-full mb-3 font-fjalla-one tracking-widest text-2xl md:text-5xl uppercase bg-clip-text text-transparent bg-gradient-to-r from-rose-300 to-amber-500 from-10% dark:from-teal-100 dark:via-teal-300 dark:to-teal-500"><span class="after:content-['►'] before:content-['◄']">weapons</span></h2>
+        <div class="grid grid-cols-2 md:grid-cols-5 gap-4 justify-evenly">
+            <% weapons.forEach(weapon => { %>
+                <div class="relative w-full group mb-4 weapon-card">
+                    <div class="w-full shadow-lg transition duration-500 weapon-cover">
+                        <img src="/img/weapon/bg-weapon.webp" alt="" class="object-contain object-center">
+                    </div>
+                    <div class="absolute mx-auto bottom-20 w-10/12 left-1/2 -translate-x-1/2 group-hover:bottom-24 md:group-hover:bottom-36 transition-all duration-300">
+                        <img src="/img/weapon/<%= weapon.image %>.webp" alt="" class="group-hover:animate-glow transition-colors duration-300 delay-500">
+                    </div>
+                    <div class="w-full absolute bottom-0 transition-all duration-300 group-hover:-bottom-10 md:group-hover:-bottom-16 p-8">
+                        <p class="text-white font-modern-antiqua tracking-widest uppercase text-center font-semibold for-text-shadow my-6 text-2xl md:my-12 md:text-3xl"><%= weapon.name %></p>
+                    </div>
+                    <div class="w-full absolute h-full top-0 weapon-shine animate-shine mix-blend-overlay group-hover:invisible"></div>
+                </div>
+            <% }) %>
+        </div>
+
+        <div class="max-w-6xl mx-auto mt-10">
+            <ul class="flex w-full justify-center gap-4 text-2xl">
+                <li class="text-slate-300 dark:text-slate-600 transition-colors duration-200"><a href="#">◁</a></li>
+                <li class="text-amber-400 dark:text-teal-400 transition-colors duration-200 hover:text-amber-400 dark:hover:text-teal-400"><a href="#">1</a></li>
+                <li class="text-slate-500 dark:text-slate-400 transition-colors duration-200 hover:text-amber-400 dark:hover:text-teal-400"><a href="#">2</a></li>
+                <li class="text-slate-500 dark:text-slate-400 transition-colors duration-200 hover:text-amber-400 dark:hover:text-teal-400"><a href="#">3</a></li>
+                <li class="text-slate-500 dark:text-slate-400 transition-colors duration-200 hover:text-amber-400 dark:hover:text-teal-400"><a href="#">▷</a></li>
+            </ul>
+        </div>
+    </div>

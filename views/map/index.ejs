@@ -1,0 +1,33 @@
+<!-- BANNER / HERO -->
+    <section class="-mt-16 h-96 md:h-168 bg-cover bg-top" style="background-image:url('/img/map/bg-map.webp')">
+        <div class="w-full h-full relative">
+            <div class="z-20 w-full h-full absolute top-0 left-0 flex items-center justify-center text-white bg-black/30">
+                <div class="p-4 text-center">
+                    <h2 class="font-fjalla-one text-2xl md:text-5xl tracking-wide uppercase text-shadow-amber dark:text-shadow-teal mb-4 text-shadow-amber">Maps</h2>
+                    <p class="font-nova-mono text-sm md:text-2xl">Next Update Show Information Region on Hover</p>
+                    <p class="font-nova-mono text-sm md:text-2xl">After hovering over a region, click on it and a list of kingdoms will appear.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container mx-auto px-6 py-2 my-10" >
+        <div class="relative w-full h-full rounded-lg shadow-lg group [&:has(.item:hover)_.item]:brightness-50">
+            <img src="/img/map/map-base.webp" alt="Base Map" class="w-full h-full">
+            <div class="absolute top-0 w-[61%] left-0 translate-x-[37%] cursor-pointer transition-all duration-300 item hover:!brightness-100">
+                <img src="/img/map/map-north.webp" alt="North Map">
+            </div>
+            <div class="absolute top-[12%] left-0 w-[33%] translate-x-[203%] cursor-pointer transition-all duration-300 item hover:!brightness-100">
+                <img src="/img/map/map-east.webp" alt="North Map">
+            </div>
+            <div class="absolute top-[14%] left-0 w-[31%] cursor-pointer transition-all duration-300 item hover:!brightness-100">
+                <img src="/img/map/map-west.webp" alt="North Map">
+            </div>
+            <div class="absolute bottom-[4%] w-[66%] translate-x-[27%] cursor-pointer transition-all duration-300 item hover:!brightness-100">
+                <img src="/img/map/map-south.webp" alt="North Map">
+            </div>
+            <div class="absolute left-1/2 bottom-[30%] w-[32%] translate-x-[-48%] cursor-pointer transition-all duration-300 item hover:!brightness-100">
+                <img src="/img/map/map-central.webp" alt="North Map">
+            </div>
+        </div>
+    </div>
